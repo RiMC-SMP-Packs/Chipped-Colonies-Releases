@@ -1,2 +1,2 @@
-# Chipped-Colonies-Releases
-Releases for the Chipped Colonies Pack
+# Castell
+Releases for the Castell modpack.
